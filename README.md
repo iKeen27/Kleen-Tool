@@ -1,23 +1,24 @@
 # KLEEN System Utility
 
-> A lightweight, automated system optimization utility engineered to minimize OS overhead and enhance I/O responsiveness for high-performance environments.
+> A lightweight, automated system optimization utility engineered to minimize OS overhead, enhance I/O responsiveness, and optimize network routing for high-performance environments.
 
 ## Overview
-In environments where system latency is critical, the continuous accumulation of temporary files and outdated caches can degrade disk I/O operations and overall responsiveness. KLEEN System Utility was developed to automate routine maintenance, preventing these bottlenecks and ensuring a streamlined operating system environment. 
+In environments where system latency is critical, the continuous accumulation of temporary files, outdated caches, and stale network configurations can degrade overall responsiveness. KLEEN System Utility was developed to automate routine maintenance, preventing these bottlenecks and ensuring a streamlined operating system environment. 
 
 **Note:** This repository serves as the official distribution hub for the compiled executable. 
 
 ## Key Features
 * **Targeted Directory Purging:** Automatically clears local and system-level `Temp` and `%temp%` directories to reclaim disk space and reduce file-system overhead.
-* **Automated GPU Subsystem Refresh:** Instantly resets the graphics driver stack (`Win+Ctrl+Shift+B` logic) to eliminate visual micro-delays and restore display responsiveness without requiring a full system reboot.
-* **Advanced Shader Cache Management:** Features a dedicated, secondary execution mode to clear accumulated DirectX/OpenGL shader caches. Designed for periodic maintenance, this is highly effective for resolving graphical anomalies or optimizing the system post-driver updates.
+* **Network Stack & DNS Optimization:** Flushes the DNS resolver cache and resets the Windows Sockets (Winsock) API. This ensures optimal routing, reduces network latency, and resolves stale connection configurations for highly stable networking.
+* **Automated GPU Subsystem Refresh:** Instantly resets the graphics driver stack to eliminate visual micro-delays and restore display responsiveness without requiring a full system reboot.
+* **Advanced Shader Cache Management:** Features a dedicated execution mode to clear accumulated DirectX/OpenGL shader caches. Designed for periodic maintenance, this is highly effective for resolving graphical anomalies or optimizing post-driver updates.
 * **Zero-Configuration Execution:** A standalone, portable executable requiring no installation.
 
 ## Getting Started
 
 ### Prerequisites
 * Windows Operating System.
-* **Administrator Privileges:** Required to successfully execute system-level directory purging.
+* **Administrator Privileges:** Required to successfully execute system-level directory purging and network resets.
 
 ### Installation & Usage
 1. Download the latest `.exe` utility from the [Releases](../../releases) page.
