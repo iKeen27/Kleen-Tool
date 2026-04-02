@@ -1,3 +1,6 @@
+<img width="960" height="480" alt="image" src="https://github.com/user-attachments/assets/4cdf5d28-c571-48a1-8d88-acdf3b63342d" />
+<img width="960" height="480" alt="image" src="https://github.com/user-attachments/assets/e4d80f9c-3fd0-43e5-a7a6-f8fc63c497cd" />
+<img width="1920" height="951" alt="image" src="https://github.com/user-attachments/assets/081dec7e-5eeb-46ba-bb4f-517118f9dcef" />
 # KLEEN System Utility
 
 > A lightweight, automated system optimization utility engineered to minimize OS overhead, enhance I/O responsiveness, and optimize network routing for high-performance environments.
